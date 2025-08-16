@@ -1,0 +1,110 @@
+/*  BODY  */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  height: 430px;
+  width: 300px;
+  border: 1px solid black;
+  padding: 12px;
+  font-size: 13px;
+}
+
+hr {
+  width: 75%;
+  color: #eee;
+}
+
+button {
+  border: none;
+  background-color: transparent;
+}
+/* --------- */
+
+/* CHECKBOX */
+.input-checkbox {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+input[type="checkbox"] {
+  margin: 10px 5px;
+  height: 30px;
+  width: 30px;
+}
+
+/* --------- */
+
+/* VOL DEPART-RETOUR */
+
+.depart-retour {
+  border: solid 1px #eee;
+  padding: 5px;
+  margin-bottom: 10px;
+}
+
+input[type="text"] {
+  border: none;
+}
+
+/* ------------- */
+
+/* ALLER-RETOUR */
+
+.aller-retour {
+  border: solid 1px #eee;
+  padding: 5px;
+  margin-bottom: 10px;
+  color: #f60;
+}
+
+/* ------------- */
+
+/* PERSONNES */
+.maDiv {
+  display: flex;
+  justify-content: space-between;
+}
+.personnes {
+  line-height: 30px;
+  margin-bottom: 10px;
+}
+
+.number {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.symboles {
+  font-size: 20px;
+  font-weight: bold;
+  color: #f60;
+}
+
+/* ------------- */
+
+/* AFFICHER LES VOLS */
+
+.afficher {
+  background-color: #f60;
+  text-align: center;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 3px;
+}
+
+.afficher button {
+  color: white;
+  font-size: 14px;
+  border: none;
+}
+
+/* ------------- */
+
+/* INFORMATIONS */
+
+.infos {
+  line-height: 25px;
+  color: #f60;
+}

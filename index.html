@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>EasyJet Booking</title>
+    <link rel="stylesheet" href="./assets/css/reset.css" />
+    <link rel="stylesheet" href="./assets/css/style.css" />
+  </head>
+  <body>
+    <section class="reservation">
+      <form action="reservation">
+        <div class="input-checkbox">
+          <input type="checkbox" id="checkbox" />
+          <label for="checkbox"> Aller simple</label>
+        </div>
+
+        <div class="depart-retour">
+          <div><label>De:</label> <input type="text" placeholder="" /></div>
+          <hr />
+          <div><label>A:</label> <input type="text" placeholder="" /></div>
+        </div>
+
+        <div class="aller-retour">
+          <p>Aller</p>
+          <hr />
+          <p>Retour</p>
+        </div>
+
+        <div class="personnes">
+          <div class="maDiv">
+            <div class="people">
+              <span>Adultes (16+) </span>
+            </div>
+            <div class="numbers">
+              <button class="symboles">-</button><span class="number"> 1 </span
+              ><button class="symboles">+</button>
+            </div>
+          </div>
+
+          <div class="maDiv">
+            <div class="people">
+              <span>Enfants (2-15) </span>
+            </div>
+            <div class="numbers">
+              <button class="symboles" style="color: black">-</button
+              ><span class="number"> 0 </span
+              ><button class="symboles">+</button>
+            </div>
+          </div>
+
+          <div class="maDiv">
+            <div class="people">
+              <span>Bébés (<2) </span>
+            </div>
+            <div class="numbers">
+              <button class="symboles" style="color: black">-</button
+              ><span class="number"> 0 </span
+              ><button class="symboles">+</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="afficher"><button>Afficher les vols ></button></div>
+
+        <div class="infos">
+          <p>A propos de l'assistance spéciale ></p>
+          <p>Nous compensons nos émissions carbone ></p>
+        </div>
+      </form>
+    </section>
+  </body>
+</html>
