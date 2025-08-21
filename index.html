@@ -6,8 +6,18 @@
     <title>EasyJet Booking</title>
     <link rel="stylesheet" href="./assets/css/reset.css" />
     <link rel="stylesheet" href="./assets/css/style.css" />
+    <link rel="stylesheet" href="./assets/css/stylesheet.css" />
+    <script
+      src="https://kit.fontawesome.com/5df503cd9b.js"
+      crossorigin="anonymous"
+    ></script>
   </head>
   <body>
+    <div class="travel-choice">
+      <div><p>Vols</p></div>
+      <div><p>Hôtels</p></div>
+      <div><p>Voitures</p></div>
+    </div>
     <section class="reservation">
       <form action="reservation">
         <div class="input-checkbox">
@@ -15,16 +25,30 @@
           <label for="checkbox"> Aller simple</label>
         </div>
 
-        <div class="depart-retour">
-          <div><label>De:</label> <input type="text" placeholder="" /></div>
-          <hr />
-          <div><label>A:</label> <input type="text" placeholder="" /></div>
+        <div class="reservation-depart-retour">
+          <div class="depart-retour">
+            <div><label>De:</label> <input type="text" placeholder="" /></div>
+            <hr />
+            <div><label>A:</label> <input type="text" placeholder="" /></div>
+          </div>
+          <div class="depart-retour-icone">
+            <i class="fa-solid fa-list"></i><i class="fa-solid fa-list"></i>
+          </div>
         </div>
 
-        <div class="aller-retour">
-          <p>Aller</p>
-          <hr />
-          <p>Retour</p>
+        <div class="reservation-aller-retour">
+          <div class="div-aller-retour">
+            <div class="aller-retour">
+              <i class="fa-solid fa-calendar-days"></i>
+              <p>Aller</p>
+            </div>
+            <hr />
+            <div class="aller-retour">
+              <i class="fa-solid fa-calendar-days"></i>
+              <p>Retour</p>
+            </div>
+          </div>
+          <div class="vide"></div>
         </div>
 
         <div class="personnes">

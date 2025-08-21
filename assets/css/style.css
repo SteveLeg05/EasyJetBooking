@@ -4,13 +4,17 @@
 }
 
 body {
-  height: 430px;
-  width: 300px;
+  font-family: easyJet Headline, sans-serif;
+  height: 480px;
+  width: 320px;
   border: 1px solid black;
-  padding: 12px;
+  /* padding: 10px; */
   font-size: 13px;
 }
-
+.reservation {
+  border: solid 2px red;
+  padding: 0 10px;
+}
 hr {
   width: 75%;
   color: #eee;
@@ -21,6 +25,23 @@ button {
   background-color: transparent;
 }
 /* --------- */
+
+/* --------  */
+
+.travel-choice {
+  border: solid 2px green;
+  display: flex;
+  justify-content: space-between;
+  height: 30px;
+}
+
+.travel-choice div {
+  border: solid 2px transparent;
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
 
 /* CHECKBOX */
 .input-checkbox {
@@ -37,26 +58,64 @@ input[type="checkbox"] {
 /* --------- */
 
 /* VOL DEPART-RETOUR */
-
+.reservation-depart-retour {
+  /* border: solid 2px green; */
+  display: flex;
+  justify-content: space-between;
+  margin: 5px 0px;
+}
 .depart-retour {
   border: solid 1px #eee;
   padding: 5px;
-  margin-bottom: 10px;
+  flex: 2;
+  /* margin-bottom: 10px; */
 }
 
 input[type="text"] {
   border: none;
 }
 
+.depart-retour-icone {
+  font-size: 25px;
+  /* border: solid 2px black; */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 10px;
+  margin-left: 10px;
+  color: #f70;
+}
+
 /* ------------- */
 
 /* ALLER-RETOUR */
 
-.aller-retour {
-  border: solid 1px #eee;
-  padding: 5px;
-  margin-bottom: 10px;
+.reservation-aller-retour {
+  display: flex;
+  justify-content: space-between;
+  /* border: solid 2px red; */
+  height: 100%;
+  width: 100%;
+  /* padding: 5px 0; */
   color: #f60;
+}
+.div-aller-retour {
+  padding: 5px 0;
+  /* border: solid 2px blue; */
+  border: solid 1px #eee;
+  flex: 2;
+}
+.aller-retour i {
+  font-size: 25px;
+}
+.aller-retour {
+  display: flex;
+  align-items: center;
+}
+
+.vide {
+  /* border: solid 2px red; */
+  width: 40px;
 }
 
 /* ------------- */
@@ -67,6 +126,7 @@ input[type="text"] {
   justify-content: space-between;
 }
 .personnes {
+  /* border: solid 2px green; */
   line-height: 30px;
   margin-bottom: 10px;
 }
